@@ -1746,7 +1746,7 @@ function library:CreateWindow(options, ...)
 	splitter.LayoutOrder = 2
 	splitter.Size = UDim2:new(6, 1)
 	splitter.Font = Enum.Font.Gotham
-	splitter.Text = "â€¢"
+	splitter.Text = "-"
 	splitter.TextColor3 = library.colors.tabText
 	colored[1 + #colored] = {splitter, "TextColor3", "tabText"}
 	splitter.TextSize = 14
