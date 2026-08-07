@@ -332,7 +332,7 @@ do
 			pcall(function()
 				if library.Backdrop then
 					library.Backdrop.Visible = (library_flags["__Designer.Background.UseBackgroundImage"] ~= false) and true
-					library.Backdrop.Image = resolveid(library_flags["__Designer.Background.ImageAssetID"] or 10717609114, "__Designer.Background.ImageAssetID") or ""
+					library.Backdrop.Image = resolveid(library_flags["__Designer.Background.ImageAssetID"] or 13449813791, "__Designer.Background.ImageAssetID") or ""
 					library.Backdrop.ImageColor3 = library_flags["__Designer.Background.ImageColor"] or Color3.new(1, 1, 1)
 					library.Backdrop.ImageTransparency = (library_flags["__Designer.Background.ImageTransparency"] or 62) / 100
 				end
@@ -1704,7 +1704,7 @@ function library:CreateWindow(options, ...)
 	innerBackdrop.Visible = (library_flags["__Designer.Background.UseBackgroundImage"] ~= false) and true
 	innerBackdrop.ImageColor3 = library_flags["__Designer.Background.ImageColor"] or Color3.new(1, 1, 1)
 	innerBackdrop.ImageTransparency = (library_flags["__Designer.Background.ImageTransparency"] or 62) / 100
-	innerBackdrop.Image = resolveid(library_flags["__Designer.Background.ImageAssetID"] or 10717609114, "__Designer.Background.ImageAssetID") or ""
+	innerBackdrop.Image = resolveid(library_flags["__Designer.Background.ImageAssetID"] or 13449813791, "__Designer.Background.ImageAssetID") or ""
 	library.Backdrop = innerBackdrop
 	tabsHolder.Name = "tabsHolder"
 	tabsHolder.Parent = innerMain
@@ -7202,7 +7202,7 @@ function library:CreateWindow(options, ...)
 			end
 		end
 		if library.Backdrop then
-			library.Backdrop.Image = resolveid(library_flags["__Designer.Background.ImageAssetID"] or 10717609114, "__Designer.Background.ImageAssetID") or ""
+			library.Backdrop.Image = resolveid(library_flags["__Designer.Background.ImageAssetID"] or 13449813791, "__Designer.Background.ImageAssetID") or ""
 			library.Backdrop.Visible = (library_flags["__Designer.Background.UseBackgroundImage"] ~= false) and true
 			library.Backdrop.ImageTransparency = (library_flags["__Designer.Background.ImageTransparency"] or 62) / 100
 			library.Backdrop.ImageColor3 = library_flags["__Designer.Background.ImageColor"] or Color3.new(1, 1, 1)
@@ -7316,7 +7316,7 @@ function library:CreateWindow(options, ...)
 			pcall(function()
 				if library.Backdrop then
 					library.Backdrop.Visible = (library_flags["__Designer.Background.UseBackgroundImage"] ~= false) and true
-					library.Backdrop.Image = resolveid(library_flags["__Designer.Background.ImageAssetID"] or 10717609114, "__Designer.Background.ImageAssetID") or ""
+					library.Backdrop.Image = resolveid(library_flags["__Designer.Background.ImageAssetID"] or 13449813791, "__Designer.Background.ImageAssetID") or ""
 					library.Backdrop.ImageColor3 = library_flags["__Designer.Background.ImageColor"] or Color3.new(1, 1, 1)
 					library.Backdrop.ImageTransparency = (library_flags["__Designer.Background.ImageTransparency"] or 62) / 100
 				end
